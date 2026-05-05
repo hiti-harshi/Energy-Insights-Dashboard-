@@ -1,4 +1,4 @@
-# ⚡ Industrial Energy Insights — Power BI Dashboard
+# ⚡Energy Insights — Power BI Dashboard
 
 > An interactive Power BI report for monitoring, analyzing, and forecasting energy consumption across industrial load types.
 
